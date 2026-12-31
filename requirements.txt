@@ -3,3 +3,4 @@ peft==0.21.3
 accelerate
 librosa
 soundfile
+spaces
