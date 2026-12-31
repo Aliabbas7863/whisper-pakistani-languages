@@ -29,6 +29,8 @@ The project uses Hugging Face Transformers and PEFT to load and run the fine-tun
 
 ##  DEMO IMAGE 
 <img width="757" height="558" alt="Screenshot 2026-12-31 123522" src="https://github.com/user-attachments/assets/d4912fe2-5810-4623-86ae-15d6394dedf4" />
+
+
 <img width="1012" height="598" alt="Screenshot 2026-12-31 123612" src="https://github.com/user-attachments/assets/55463cfd-d1e9-41e8-a8c5-b708c48bd8e9" />
 
 
